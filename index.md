@@ -2,4 +2,5 @@
 ## This is not quite as big of a header
 #### This is the smaller header
 
-I changed the file to include headers and practice writing code
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+
